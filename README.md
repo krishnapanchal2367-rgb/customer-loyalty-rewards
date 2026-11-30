@@ -223,7 +223,7 @@ git push
 
 GitHub:
 
-https://github.com/pareshmunjani/customer-loyalty-rewards
+
 
 ---
 
