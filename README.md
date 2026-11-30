@@ -109,7 +109,7 @@ The project uses Core PHP and does not require Laravel, React, Node.js, or other
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/pareshmunjani/customer-loyalty-rewards
+git clone https://github.com/krishnapanchal2367-rgb/customer-loyalty-rewards
 ```
 
 **2. Place the project inside XAMPP**
@@ -223,7 +223,7 @@ git push
 
 GitHub:
 
-
+https://github.com/krishnapanchal2367-rgb/customer-loyalty-rewards
 
 ---
 
